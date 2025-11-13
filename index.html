@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./site8.js"defer></script>
+    <title>Calculo do vinho</title>
+</head>
+<body>
+    <label for="raio">Digito o valor do Raio</label><br>
+    <input type="number"  id="raio" placeholder="raio"><br><br>
+
+    <label for="alturaCil">Digito o valor da Altura do Cilindro</label><br>
+    <input type="number"  id="alturaCil" placeholder="alturaCil"><br><br>
+
+    <label for="altura">Digito o valor da Altura</label><br>
+    <input type="number"  id="altura" placeholder="altura"><br><br>
+
+    <label for="y">Digito o valor do Diâmetro maior</label><br>
+    <input type="number"  id="y" placeholder="y"><br><br>
+
+    <label for="z">Digito o valor do Diâmetreo menor</label><br>
+    <input type="number"  id="z" placeholder="z"><br><br>
+
+    <label for="tipo">seleione o Tipo!</label><br>
+    <select id="tipo"><br>
+        <option value="">-- Selecione --</option>
+        <option value="Garrafa">Custo da Garrafa</option>
+        <option value="Barril">Custo do Barril</option>
+    </select><br><br>
+    <button onclick="principal()">Calcular</button>
+    
+    <div id="resposta"></div>
+</body>
+</html>
